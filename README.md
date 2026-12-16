@@ -15,7 +15,6 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 | 🏆 **AAKRUTI 2026, Dassault Systèmes** | Encouragement Award at the India Finale, Top 10 of 2,400+ teams · Electronics Lead and finale presenter of AquaSentinel |
 | 🌾 **HACK CORE 2026, IIT Ropar** | National Top 6 of 556 applications · backend, cloud and data for AgriAttribute AI |
 | 🔬 **CREST CHIP FORGE 2026, BITS Pilani Hyderabad** | One of 40 students in a 12-day cleanroom programme · now researching laser-induced graphene sensors |
-| 🩹 **Vishwakarma Awards 2026–27** | Stage 3 with DermaSense · Stage 2 as Team Lead of AquaRight |
 | 🥈🥉 **Prometeo '26, IIT Jodhpur** | 2nd prize (WireWizards) and 3rd prize (Designathon) with Team NextGen SANJIVANI |
 
 ## What I've built
@@ -27,14 +26,14 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Bhakti2709/Nesting.AI"><img src="assets/lasernest_nesting_run.jpg" alt="LaserNest AI nesting run on an L-shaped offcut with two holes"></a><br><b>LaserNest AI</b><br>Maps the leftover metal sheet, holes included, and fits the next job's parts onto it with a heuristic + genetic algorithm + simulated annealing. Exports DXF for the laser cutter.<br><sub>output of the nesting engine on a sample offcut</sub></td>
-<td valign="top"><a href="https://github.com/Bhakti2709/order-to-audit"><img src="assets/order_to_audit_dashboard.jpg" alt="Order-to-Audit owner dashboard"></a><br><b>Order-to-Audit</b><br>Orders, stock, production runs, weighted-average costing, GST invoices and an audit log for a small snack factory. Python stdlib and SQLite, with a benchmark test.<br><sub><a href="https://order-to-audit-72dc.onrender.com/">live demo</a> · screenshot from a local run</sub></td>
+<td valign="top"><a href="https://github.com/Bhakti2709/order-to-audit"><img src="assets/order_to_audit_dashboard.jpg" alt="Order-to-Audit owner dashboard"></a><br><b>Order-to-Audit</b><br>Orders, stock, production runs, weighted-average costing, GST invoices and an audit log for a small snack factory. Python stdlib and SQLite, with a benchmark test.<br><sub>screenshot from a local run</sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Bhakti2709/Internship-Management-for-University"><img src="assets/cims_admin_dashboard.jpg" alt="CIMS admin dashboard"></a><br><b>CIMS</b><br>Internship management for a college placement cell: separate portals for admin, faculty and students, from application to evaluation. Spring Boot, React and MySQL.<br><sub>screenshot of the running portal</sub></td>
-<td valign="top"><a href="https://github.com/Bhakti2709/margadarshak-ai"><img src="assets/margadarshak_home.jpg" alt="Margadarshak AI home screen"></a><br><b>Margadarshak AI</b><br>Fills official forms by voice, one question at a time, in English, Hindi or Marathi. Works offline and keeps saved details on the device.<br><sub>screenshot of the running app</sub></td>
+<td valign="top"><a href="https://github.com/Bhakti2709/margadarshak-ai"><img src="assets/margadarshak_home.jpg" alt="Margadarshak AI home screen"></a><br><b>Margadarshak AI</b><br>Fills official forms by voice, one question at a time, in English, Hindi or Marathi. Works offline and keeps saved details on the device.<br><sub><a href="https://bhakti2709.github.io/margadarshak-ai/">live demo</a> · screenshot of the running app</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/soham0777/dermasense-vishwakarma-2026"><img src="assets/dermasense_cad.jpg" alt="DermaSense CAD assembly: laser-written strip and clip-on reader"></a><br><b>DermaSense</b> · team project<br>A laser-written two-zone strip and a clip-on reader that tell carers when a covered dressing needs changing, without lifting it. Stage 3, Vishwakarma Awards.<br><sub>CAD assembly from the project repo</sub></td>
+<td valign="top"><a href="https://github.com/soham0777/dermasense-vishwakarma-2026"><img src="assets/dermasense_cad.jpg" alt="DermaSense CAD assembly: laser-written strip and clip-on reader"></a><br><b>DermaSense</b> · team project<br>A laser-written two-zone strip and a clip-on reader that tell carers when a covered dressing needs changing, without lifting it. Software &amp; CAD design specification.<br><sub>CAD assembly from the project repo</sub></td>
 <td valign="top"><b>More</b><br><br>
 🤖 <a href="https://github.com/soham0777/Sanjivani-Humanoid-Robot">Sanjivani Humanoid Robot</a> and <a href="https://github.com/soham0777/PID-Line-Follower-Robot">PID Line Follower</a>: Team NextGen SANJIVANI robots shown and raced at Prometeo '26<br><br>
 🌦️ Campus automatic weather station, installed with WeatherCast Solutions (July 2025)<br><br>
@@ -51,7 +50,7 @@ Soham and I have built several projects as a team. They live in his account (my 
 |---|---|---|
 | [AquaSentinel](https://github.com/soham0777/AquaSentinel) | Electronics lead, finale presenter | Encouragement Award, AAKRUTI 2026 India Finale |
 | [AgriAttribute AI](https://github.com/annam-iitrpr/hack-core-ps07-agriattribute) | Backend, cloud and data; main developer of the COEP Phaltan rebuild | National Top 6, HACK CORE 2026 |
-| [DermaSense](https://github.com/soham0777/dermasense-vishwakarma-2026) | Co-author | Stage 3, Vishwakarma Awards 2026–27 |
+| [DermaSense](https://github.com/soham0777/dermasense-vishwakarma-2026) | Co-author | Design specification (ESP32-C3, SOLIDWORKS, KiCad) |
 | [Sanjivani Humanoid](https://github.com/soham0777/Sanjivani-Humanoid-Robot) · [Line Follower](https://github.com/soham0777/PID-Line-Follower-Robot) | Team NextGen SANJIVANI member | Prometeo '26, IIT Jodhpur; Maker Fest Vadodara 2026 selection |
 | AgriScan AI | Field testing with farmers at Pune Agri College | Final round, Pune Agri Hackathon 2025 |
 

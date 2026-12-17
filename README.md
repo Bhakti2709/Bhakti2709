@@ -25,11 +25,11 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 <td width="50%" valign="top"><a href="https://github.com/annam-iitrpr/hack-core-ps07-agriattribute"><img src="assets/agriattribute_live_app.jpg" alt="AgriAttribute AI live app: today's spray decision and expected extra profit per acre"></a><br><b>AgriAttribute AI</b> · team project<br>Did the biological product really raise the yield? XGBoost + SHAP with a counterfactual estimate, turned into rupees per acre. I built the backend, cloud and data side.<br><sub><a href="https://agriattribute-ha097.streamlit.app">live demo</a> · screenshot of the running app</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/Bhakti2709/Nesting.AI"><img src="assets/lasernest_nesting_run.jpg" alt="LaserNest AI nesting run on an L-shaped offcut with two holes"></a><br><b>LaserNest AI</b><br>Maps the leftover metal sheet, holes included, and fits the next job's parts onto it with a heuristic + genetic algorithm + simulated annealing. Exports DXF for the laser cutter.<br><sub>output of the nesting engine on a sample offcut</sub></td>
+<td valign="top"><a href="https://github.com/Bhakti2709/Nesting.AI"><img src="assets/lasernest_nesting_run.jpg" alt="LaserNest AI nesting run on an L-shaped offcut with two holes"></a><br><b>LaserNest AI</b><br>Maps the leftover metal sheet, holes included, and fits the next job's parts onto it with a heuristic + genetic algorithm + simulated annealing. Exports DXF for the laser cutter.<br><sub><a href="https://bhakti2709.github.io/Nesting.AI/">live demo</a> · output of the nesting engine on a sample offcut</sub></td>
 <td valign="top"><a href="https://github.com/Bhakti2709/order-to-audit"><img src="assets/order_to_audit_dashboard.jpg" alt="Order-to-Audit owner dashboard"></a><br><b>Order-to-Audit</b><br>Orders, stock, production runs, weighted-average costing, GST invoices and an audit log for a small snack factory. Python stdlib and SQLite, with a benchmark test.<br><sub>screenshot from a local run</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/Bhakti2709/Internship-Management-for-University"><img src="assets/cims_admin_dashboard.jpg" alt="CIMS admin dashboard"></a><br><b>CIMS</b><br>Internship management for a college placement cell: separate portals for admin, faculty and students, from application to evaluation. Spring Boot, React and MySQL.<br><sub>screenshot of the running portal</sub></td>
+<td valign="top"><a href="https://github.com/Bhakti2709/cims-internship-portal"><img src="assets/cims_admin_dashboard.jpg" alt="CIMS admin dashboard"></a><br><b>CIMS</b><br>Internship management for a college placement cell: separate portals for admin, faculty and students, from application to evaluation. Spring Boot, React and MySQL.<br><sub>screenshot of the running portal</sub></td>
 <td valign="top"><a href="https://github.com/Bhakti2709/margadarshak-ai"><img src="assets/margadarshak_home.jpg" alt="Margadarshak AI home screen"></a><br><b>Margadarshak AI</b><br>Fills official forms by voice, one question at a time, in English, Hindi or Marathi. Works offline and keeps saved details on the device.<br><sub><a href="https://bhakti2709.github.io/margadarshak-ai/">live demo</a> · screenshot of the running app</sub></td>
 </tr>
 <tr>
@@ -37,14 +37,13 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 <td valign="top"><b>More</b><br><br>
 🤖 <a href="https://github.com/soham0777/Sanjivani-Humanoid-Robot">Sanjivani Humanoid Robot</a> and <a href="https://github.com/soham0777/PID-Line-Follower-Robot">PID Line Follower</a>: Team NextGen SANJIVANI robots shown and raced at Prometeo '26<br><br>
 🌦️ Campus automatic weather station, installed with WeatherCast Solutions (July 2025)<br><br>
-📡 Student radio-antenna project with GMRT (NCRA-TIFR)<br><br>
-📚 <a href="https://github.com/Bhakti2709/btech-coursework">First-year coursework</a>: a C++ voting system and lab assignments</td>
+📡 Student radio-antenna project with GMRT (NCRA-TIFR)</td>
 </tr>
 </table>
 
 ## Built together with [@soham0777](https://github.com/soham0777)
 
-Soham and I have built several projects as a team. They live in his account (my forks keep the credit with him), so here is what my part was:
+Several team projects live on Soham's profile (`@soham0777`), while `AquaSentinel` and `AgriAttribute AI` stay pinned here as active forks — here is what I built:
 
 | Project | My part | Result |
 |---|---|---|
@@ -62,4 +61,4 @@ Soham and I have built several projects as a team. They live in his account (my 
 **Hardware & lab** Arduino · Raspberry Pi · sensor interfacing · PCB design (KiCad) · Raman data analysis · cleanroom basics<br>
 **Front end** React · Angular · HTML / CSS
 
-📫 Open to internships in sensing, embedded systems, AI and backend engineering · [LinkedIn](https://www.linkedin.com/in/bhakti-kadam-6852ba326/)
+📫 Open to internships in sensing, embedded systems, AI and backend engineering · [Portfolio](https://bhakti2709.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhakti-kadam-6852ba326/)

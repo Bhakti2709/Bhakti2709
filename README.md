@@ -1,7 +1,9 @@
 <p align="center"><img src="assets/banner.jpg" width="100%" alt="Bhakti Kadam: sensors, AI and software for clean water and farming. Photo: AAKRUTI 2026 India Finale, Pune"></p>
 
 <p align="center">
+<a href="https://bhakti2709.github.io/"><img src="https://img.shields.io/badge/Portfolio-bhakti2709.github.io-0f172a?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/bhakti-kadam-6852ba326/"><img src="https://img.shields.io/badge/LinkedIn-Bhakti_Kadam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://orcid.org/0009-0009-7418-765X"><img src="https://img.shields.io/badge/ORCID-0009--0009--7418--765X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 <img src="https://img.shields.io/badge/B.Tech_CSE-Sanjivani_University_'28-1e3a5f?style=for-the-badge" alt="B.Tech CSE, Sanjivani University, 2028">
 <img src="https://img.shields.io/badge/Open_to-internships-16a34a?style=for-the-badge" alt="Open to internships">
 </p>
@@ -22,7 +24,7 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/soham0777/AquaSentinel"><img src="assets/aquasentinel_finale_stage.jpg" alt="Team presenting AquaSentinel on stage at the AAKRUTI 2026 India Finale"></a><br><b>AquaSentinel</b> · team project<br>A float on a bridge pier reads the river every 15 minutes and raises its own alarm when a spill passes. I did the sensors, wiring and power, and presented it to the jury.<br><sub><a href="https://soham0777.github.io/AquaSentinel/">website</a> · photo: Dassault Systèmes Solutions Lab</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/annam-iitrpr/hack-core-ps07-agriattribute"><img src="assets/agriattribute_live_app.jpg" alt="AgriAttribute AI live app: today's spray decision and expected extra profit per acre"></a><br><b>AgriAttribute AI</b> · team project<br>Did the biological product really raise the yield? XGBoost + SHAP with a counterfactual estimate, turned into rupees per acre. I built the backend, cloud and data side.<br><sub><a href="https://agriattribute-ha097.streamlit.app">live demo</a> · screenshot of the running app</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/annam-iitrpr/hack-core-ps07-agriattribute"><img src="assets/agriattribute_live_app.jpg" alt="AgriAttribute AI live app: today's spray decision and expected extra profit per acre"></a><br><b>AgriAttribute AI</b> · team project<br>Did the biological product really raise the yield? XGBoost + SHAP with a counterfactual estimate, turned into rupees per acre. I built the backend, cloud and data side.<br><sub><a href="https://agriattribute-ha097.streamlit.app">live demo</a> · <a href="https://doi.org/10.5281/zenodo.24797884">Zenodo DOI</a> · screenshot of the running app</sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Bhakti2709/Nesting.AI"><img src="assets/lasernest_nesting_run.jpg" alt="LaserNest AI nesting run on an L-shaped offcut with two holes"></a><br><b>LaserNest AI</b><br>Maps the leftover metal sheet, holes included, and fits the next job's parts onto it with a heuristic + genetic algorithm + simulated annealing. Exports DXF for the laser cutter.<br><sub><a href="https://bhakti2709.github.io/Nesting.AI/">live demo</a> · output of the nesting engine on a sample offcut</sub></td>
@@ -33,7 +35,7 @@ I'm a third-year Computer Science student at Sanjivani University, Kopargaon. I 
 <td valign="top"><a href="https://github.com/Bhakti2709/margadarshak-ai"><img src="assets/margadarshak_home.jpg" alt="Margadarshak AI home screen"></a><br><b>Margadarshak AI</b><br>Fills official forms by voice, one question at a time, in English, Hindi or Marathi. Works offline and keeps saved details on the device.<br><sub><a href="https://bhakti2709.github.io/margadarshak-ai/">live demo</a> · screenshot of the running app</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/soham0777/dermasense-vishwakarma-2026"><img src="assets/dermasense_cad.jpg" alt="DermaSense CAD assembly: laser-written strip and clip-on reader"></a><br><b>DermaSense</b> · team project<br>A laser-written two-zone strip and a clip-on reader that tell carers when a covered dressing needs changing, without lifting it. Software &amp; CAD design specification.<br><sub>CAD assembly from the project repo</sub></td>
+<td valign="top"><a href="https://github.com/soham0777/dermasense"><img src="assets/dermasense_cad.jpg" alt="DermaSense CAD assembly: laser-written strip and clip-on reader"></a><br><b>DermaSense</b> · team project<br>A laser-written two-zone strip and a clip-on reader that tell carers when a covered dressing needs changing, without lifting it. Software &amp; CAD design specification.<br><sub>CAD assembly from the project repo</sub></td>
 <td valign="top"><b>More</b><br><br>
 🤖 <a href="https://github.com/soham0777/Sanjivani-Humanoid-Robot">Sanjivani Humanoid Robot</a> and <a href="https://github.com/soham0777/PID-Line-Follower-Robot">PID Line Follower</a>: Team NextGen SANJIVANI robots shown and raced at Prometeo '26<br><br>
 🌦️ Campus automatic weather station, installed with WeatherCast Solutions (July 2025)<br><br>
@@ -48,8 +50,8 @@ Several team projects live on Soham's profile (`@soham0777`), while `AquaSentine
 | Project | My part | Result |
 |---|---|---|
 | [AquaSentinel](https://github.com/soham0777/AquaSentinel) | Electronics lead, finale presenter | Encouragement Award, AAKRUTI 2026 India Finale |
-| [AgriAttribute AI](https://github.com/annam-iitrpr/hack-core-ps07-agriattribute) | Backend, cloud and data; main developer of the COEP Phaltan rebuild | National Top 6, HACK CORE 2026 |
-| [DermaSense](https://github.com/soham0777/dermasense-vishwakarma-2026) | Co-author | Design specification (ESP32-C3, SOLIDWORKS, KiCad) |
+| [AgriAttribute AI](https://github.com/annam-iitrpr/hack-core-ps07-agriattribute) ([DOI](https://doi.org/10.5281/zenodo.24797884)) | Backend, cloud and data; main developer of the COEP Phaltan rebuild | National Top 6, HACK CORE 2026 |
+| [DermaSense](https://github.com/soham0777/dermasense) | Co-author | Design specification (ESP32-C3, SOLIDWORKS, KiCad) |
 | [Sanjivani Humanoid](https://github.com/soham0777/Sanjivani-Humanoid-Robot) · [Line Follower](https://github.com/soham0777/PID-Line-Follower-Robot) | Team NextGen SANJIVANI member | Prometeo '26, IIT Jodhpur; Maker Fest Vadodara 2026 selection |
 | AgriScan AI | Field testing with farmers at Pune Agri College | Final round, Pune Agri Hackathon 2025 |
 
